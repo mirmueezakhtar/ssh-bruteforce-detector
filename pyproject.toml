@@ -7,7 +7,7 @@ name = "ssh-bruteforce-detector"
 version = "1.0.0"
 description = "Find SSH brute-force attempts in auth.log, secure or journalctl output"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [{name = "Mir Mueez Akhtar"}]
 keywords = ["ssh", "security", "brute-force", "auth.log", "blue-team"]

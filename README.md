@@ -8,7 +8,7 @@ If you've ever looked at `/var/log/auth.log` on a VPS, you know it's full of bot
 
 I started it while working with Wazuh in a semester project. I wanted to understand what a brute-force rule actually does, so I wrote my own, and then kept adding things until it was useful on my own server.
 
-No dependencies, just Python 3.8+.
+No dependencies, just Python 3.10+.
 
 ## Install
 
